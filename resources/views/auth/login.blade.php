@@ -53,9 +53,9 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    background:url(https://4kwallpapers.com/images/walls/thumbs_3t/9766.jpg);
-    background-size: cover;
+    background-color: #3d11edff;
+    min-height: 100vh;   
+     background-size: cover;
     background-position: center;
 }
 .wrapper {

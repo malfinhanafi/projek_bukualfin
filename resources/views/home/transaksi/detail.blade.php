@@ -12,7 +12,7 @@
             <p><strong>Pembeli:</strong> {{ $transaksi->pembeli->nama_pembeli ?? '-' }}</p>
             <p><strong>Kasir:</strong> {{ $transaksi->kasir->name ?? '-' }}</p>
             <p><strong>Tanggal Transaksi:</strong> {{ $transaksi->tanggal_transaksi }}</p>
-            <p><strong>Total Harga:</strong> Rp{{ number_format($transaksi->total_harga, 0, ',', '.') }}</p>
+            <p><strong>Total Harga: </strong> Rp{{ number_format($transaksi->total_harga, 0, ',', '.') }}</p>
             <p><strong>Metode Pembayaran:</strong> {{ $transaksi->metode_pembayaran }}</p>
             <p><strong>Uang Diterima:</strong> Rp{{ number_format($transaksi->uang_diterima ?? 0, 0, ',', '.') }}</p>
             <p><strong>Uang Kembalian:</strong> Rp{{ number_format($transaksi->uang_kembalian ?? 0, 0, ',', '.') }}</p>
@@ -47,7 +47,7 @@
     </div>
 </div>
 @endsection
-
+ 
 
 
 
